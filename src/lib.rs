@@ -1,6 +1,9 @@
 //! Wormhole: a wireframe tunnel in Braille dots. Rings leave the mouth in
 //! the middle, one per kick when the beat is steady, and grow past the
 //! edges. Kick, snare and hi-hat each set off an effect.
+#[allow(dead_code)]
+mod color;
+
 use cliamp_plugin::{Frame, Reply, Value, plugin};
 
 fn handle(_: &str, _: &Value) -> Reply {
