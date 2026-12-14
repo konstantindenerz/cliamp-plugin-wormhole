@@ -1,0 +1,15 @@
+{
+  "abi": 1,
+  "id": "wormhole",
+  "name": "Wormhole",
+  "version": "2.0.0",
+  "description": "Wireframe tunnel that flies one ring per beat",
+  "visualizer": true,
+  "events": ["playback.state"],
+  "fields": [
+    {"key": "dim", "label": "Wall and far rings"},
+    {"key": "text", "label": "Near rings"},
+    {"key": "beat", "label": "Kick waves"},
+    {"key": "hot", "label": "Hard hits"}
+  ]
+}
