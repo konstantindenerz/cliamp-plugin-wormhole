@@ -4,6 +4,8 @@
 #[allow(dead_code)]
 mod color;
 #[allow(dead_code)]
+mod draw;
+#[allow(dead_code)]
 mod music;
 #[allow(dead_code)]
 mod state;
