@@ -5,6 +5,8 @@ mod color;
 mod draw;
 mod music;
 mod state;
+#[cfg(test)]
+mod tests;
 mod wormhole;
 
 use cliamp_plugin::{Frame, Reply, Value, call, json, plugin};
