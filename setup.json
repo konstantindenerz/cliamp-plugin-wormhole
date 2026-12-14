@@ -1,0 +1,22 @@
+{
+  "intro": "A wireframe tunnel that flies one ring per beat. All settings are optional.",
+  "fields": {
+    "dim": {
+      "default": "7",
+      "help": "Wall and far rings. A palette index from 0 to 255 or a hex color like #808080."
+    },
+    "text": {
+      "default": "15",
+      "help": "Near rings. A palette index from 0 to 255 or a hex color like #ffffff."
+    },
+    "beat": {
+      "default": "11",
+      "help": "Shock waves of the kicks. A palette index from 0 to 255 or a hex color like #ffff00."
+    },
+    "hot": {
+      "default": "9",
+      "help": "Hard hits and warp stars. A palette index from 0 to 255 or a hex color like #ff0000."
+    }
+  },
+  "next": "Press v in the player until you get to Wormhole."
+}
