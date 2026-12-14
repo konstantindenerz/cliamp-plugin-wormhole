@@ -3,6 +3,10 @@
 //! edges. Kick, snare and hi-hat each set off an effect.
 #[allow(dead_code)]
 mod color;
+#[allow(dead_code)]
+mod music;
+#[allow(dead_code)]
+mod state;
 
 use cliamp_plugin::{Frame, Reply, Value, plugin};
 
